@@ -1,0 +1,46 @@
+name: Bug report
+description: Report reproducible behavior that appears incorrect
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve VaporHuman. Do not include secrets, private data, or vulnerability details. Use the Security tab for vulnerabilities.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and did not find the same report.
+          required: true
+        - label: This is not a security vulnerability.
+          required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened, and what should have happened?
+      placeholder: A concise description of the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction
+      description: Provide the smallest reliable sequence of steps.
+      placeholder: |
+        1. Configure …
+        2. Run …
+        3. Observe …
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include relevant version, operating system, browser, runtime, or commit.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and additional context
+      description: Add sanitized logs, screenshots, or links. Remove credentials and personal data.

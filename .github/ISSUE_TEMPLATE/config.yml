@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/VaporHuman/.github/security/policy
+    about: Read the security policy and report vulnerabilities privately.
+  - name: VaporHuman website
+    url: https://vaporhuman.com
+    about: Organization information and official contact channels.
+  - name: Organization projects
+    url: https://github.com/orgs/VaporHuman/projects
+    about: View organization-level planning and roadmap projects.
