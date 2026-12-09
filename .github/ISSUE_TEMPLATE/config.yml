@@ -6,6 +6,3 @@ contact_links:
   - name: VaporHuman website
     url: https://vaporhuman.com
     about: Organization information and official contact channels.
-  - name: Organization projects
-    url: https://github.com/orgs/VaporHuman/projects
-    about: View organization-level planning and roadmap projects.
