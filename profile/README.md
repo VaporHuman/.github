@@ -8,4 +8,4 @@
 
 Built with curiosity, care, and a commitment to unconditional love.
 
-Report suspected vulnerabilities privately through the affected repository’s **Security** tab.
+[Support](https://vaporhuman.com/support) · Report suspected vulnerabilities privately through the affected repository’s **Security** tab.
